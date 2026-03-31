@@ -1,0 +1,1297 @@
+[
+  {
+    "s": "URANUS",
+    "r": "married_to",
+    "o": "GAEA"
+  },
+  {
+    "s": "URANUS",
+    "r": "parent_of",
+    "o": "OCEANUS"
+  },
+  {
+    "s": "GAEA",
+    "r": "parent_of",
+    "o": "OCEANUS"
+  },
+  {
+    "s": "URANUS",
+    "r": "parent_of",
+    "o": "AETHER"
+  },
+  {
+    "s": "URANUS",
+    "r": "parent_of",
+    "o": "AER"
+  },
+  {
+    "s": "GAEA",
+    "r": "parent_of",
+    "o": "PONTUS"
+  },
+  {
+    "s": "GAEA",
+    "r": "parent_of",
+    "o": "NEREUS"
+  },
+  {
+    "s": "GAEA",
+    "r": "parent_of",
+    "o": "THAUMAS"
+  },
+  {
+    "s": "GAEA",
+    "r": "parent_of",
+    "o": "PHORCYD"
+  },
+  {
+    "s": "GAEA",
+    "r": "parent_of",
+    "o": "CETO"
+  },
+  {
+    "s": "GAEA",
+    "r": "parent_of",
+    "o": "EURYBIA"
+  },
+  {
+    "s": "URANUS",
+    "r": "parent_of",
+    "o": "EREBUS"
+  },
+  {
+    "s": "URANUS",
+    "r": "parent_of",
+    "o": "NYX"
+  },
+  {
+    "s": "NYX",
+    "r": "parent_of",
+    "o": "EOS"
+  },
+  {
+    "s": "NYX",
+    "r": "parent_of",
+    "o": "HEMERA"
+  },
+  {
+    "s": "URANUS",
+    "r": "parent_of",
+    "o": "GIANTS"
+  },
+  {
+    "s": "URANUS",
+    "r": "parent_of",
+    "o": "TITANS"
+  },
+  {
+    "s": "EREBUS",
+    "r": "sibling_of",
+    "o": "NYX"
+  },
+  {
+    "s": "EREBUS",
+    "r": "rules_over",
+    "o": "TARTARUS"
+  },
+  {
+    "s": "NYX",
+    "r": "married_to",
+    "o": "EREBUS"
+  },
+  {
+    "s": "URANUS",
+    "r": "parent_of",
+    "o": "EOS"
+  },
+  {
+    "s": "URANUS",
+    "r": "parent_of",
+    "o": "HEMERA"
+  },
+  {
+    "s": "URANUS",
+    "r": "overthrows",
+    "o": "GIANTS"
+  },
+  {
+    "s": "GAEA",
+    "r": "initiated",
+    "o": "TITANOMACHIA"
+  },
+  {
+    "s": "CRONUS",
+    "r": "wounded",
+    "o": "URANUS"
+  },
+  {
+    "s": "CRONUS",
+    "r": "parent_of",
+    "o": "HADES"
+  },
+  {
+    "s": "CRONUS",
+    "r": "parent_of",
+    "o": "POSEIDON"
+  },
+  {
+    "s": "CRONUS",
+    "r": "parent_of",
+    "o": "ZEUS"
+  },
+  {
+    "s": "CRONUS",
+    "r": "parent_of",
+    "o": "HESTIA"
+  },
+  {
+    "s": "CRONUS",
+    "r": "parent_of",
+    "o": "DEMETER"
+  },
+  {
+    "s": "CRONUS",
+    "r": "parent_of",
+    "o": "HERA"
+  },
+  {
+    "s": "CRONUS",
+    "r": "swallows",
+    "o": "children"
+  },
+  {
+    "s": "RHEA",
+    "r": "parent_of",
+    "o": "ZEUS"
+  },
+  {
+    "s": "RHEA",
+    "r": "parent_of",
+    "o": "HESTIA"
+  },
+  {
+    "s": "RHEA",
+    "r": "parent_of",
+    "o": "DEMETER"
+  },
+  {
+    "s": "RHEA",
+    "r": "parent_of",
+    "o": "HERA"
+  },
+  {
+    "s": "RHEA",
+    "r": "parent_of",
+    "o": "HADES"
+  },
+  {
+    "s": "RHEA",
+    "r": "parent_of",
+    "o": "POSEIDON"
+  },
+  {
+    "s": "RHEA",
+    "r": "sends_on_quest",
+    "o": "ZEUS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "dethroned",
+    "o": "CRONUS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "participated_in",
+    "o": "TITANOMACHIA"
+  },
+  {
+    "s": "ZEUS",
+    "r": "fled_to",
+    "o": "CRETE"
+  },
+  {
+    "s": "ZEUS",
+    "r": "rescues",
+    "o": "GIANTS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "calls_to_aid",
+    "o": "CYCLOPS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "defeats",
+    "o": "CRONUS"
+  },
+  {
+    "s": "CRONUS",
+    "r": "banished_from",
+    "o": "TARTARUS"
+  },
+  {
+    "s": "CRONUS",
+    "r": "cursed",
+    "o": "ZEUS"
+  },
+  {
+    "s": "CRONUS",
+    "r": "foretold",
+    "o": "ZEUS"
+  },
+  {
+    "s": "CRONUS",
+    "r": "imprisons",
+    "o": "GIANTS"
+  },
+  {
+    "s": "RHEA",
+    "r": "worshipped_at",
+    "o": "CRETE"
+  },
+  {
+    "s": "RHEA",
+    "r": "worshipped_at",
+    "o": "PHRYGIA"
+  },
+  {
+    "s": "ATYS",
+    "r": "fled_to",
+    "o": "MOUNTAINS"
+  },
+  {
+    "s": "CYBELE",
+    "r": "created",
+    "o": "yearly mourning"
+  },
+  {
+    "s": "CORYBANTES",
+    "r": "participated_in",
+    "o": "yearly mourning"
+  },
+  {
+    "s": "OPS",
+    "r": "married_to",
+    "o": "CRONUS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "rules_over",
+    "o": "GODS"
+  },
+  {
+    "s": "HADES",
+    "r": "rules_over",
+    "o": "Lower World"
+  },
+  {
+    "s": "POSEIDON",
+    "r": "rules_over",
+    "o": "Sea"
+  },
+  {
+    "s": "ZEUS",
+    "r": "imprisons",
+    "o": "TYPHON"
+  },
+  {
+    "s": "GAEA",
+    "r": "created",
+    "o": "GIANTS"
+  },
+  {
+    "s": "GIANTS",
+    "r": "wars_against",
+    "o": "OLYMPIANS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "defeats",
+    "o": "TYPHON"
+  },
+  {
+    "s": "DEUCALION",
+    "r": "born_from",
+    "o": "PROMETHEUS"
+  },
+  {
+    "s": "DEUCALION",
+    "r": "married_to",
+    "o": "PYRRHA"
+  },
+  {
+    "s": "DEUCALION",
+    "r": "participated_in",
+    "o": "flood"
+  },
+  {
+    "s": "DEUCALION",
+    "r": "consulted",
+    "o": "oracle of THEMIS"
+  },
+  {
+    "s": "PROMETHEUS",
+    "r": "created",
+    "o": "man"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "grants_power_to",
+    "o": "man"
+  },
+  {
+    "s": "PROMETHEUS",
+    "r": "tricks",
+    "o": "ZEUS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "punishes",
+    "o": "mankind"
+  },
+  {
+    "s": "HEPHAESTUS",
+    "r": "creates",
+    "o": "beautiful woman"
+  },
+  {
+    "s": "ZEUS",
+    "r": "punishes",
+    "o": "MORTALS"
+  },
+  {
+    "s": "HEPHAESTUS",
+    "r": "creates",
+    "o": "PANDORA"
+  },
+  {
+    "s": "HERMES",
+    "r": "sends_on_quest",
+    "o": "PANDORA"
+  },
+  {
+    "s": "EPIMETHEUS",
+    "r": "married_to",
+    "o": "PANDORA"
+  },
+  {
+    "s": "PANDORA",
+    "r": "caused",
+    "o": "PUNISHMENT"
+  },
+  {
+    "s": "ZEUS",
+    "r": "punishes",
+    "o": "PROMETHEUS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "imprisons",
+    "o": "PROMETHEUS"
+  },
+  {
+    "s": "HERACLES",
+    "r": "frees",
+    "o": "PROMETHEUS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "worshipped_at",
+    "o": "DODONA"
+  },
+  {
+    "s": "ZEUS",
+    "r": "worshipped_at",
+    "o": "OLYMPIA"
+  },
+  {
+    "s": "METIS",
+    "r": "married_to",
+    "o": "ZEUS"
+  },
+  {
+    "s": "METIS",
+    "r": "parent_of",
+    "o": "PALLAS-ATHENE"
+  },
+  {
+    "s": "CRONUS",
+    "r": "swallows",
+    "o": "METIS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "sends_on_quest",
+    "o": "HEPHAESTUS"
+  },
+  {
+    "s": "HEPHAESTUS",
+    "r": "creates",
+    "o": "PALLAS-ATHENE"
+  },
+  {
+    "s": "THEMIS",
+    "r": "married_to",
+    "o": "ZEUS"
+  },
+  {
+    "s": "EURYNOME",
+    "r": "married_to",
+    "o": "ZEUS"
+  },
+  {
+    "s": "DEMETER",
+    "r": "married_to",
+    "o": "ZEUS"
+  },
+  {
+    "s": "MNEMOSYNE",
+    "r": "married_to",
+    "o": "ZEUS"
+  },
+  {
+    "s": "LETO",
+    "r": "married_to",
+    "o": "ZEUS"
+  },
+  {
+    "s": "HERA",
+    "r": "married_to",
+    "o": "ZEUS"
+  },
+  {
+    "s": "LETO",
+    "r": "parent_of",
+    "o": "APOLLO"
+  },
+  {
+    "s": "LETO",
+    "r": "parent_of",
+    "o": "ARTEMIS"
+  },
+  {
+    "s": "HERA",
+    "r": "persecutes",
+    "o": "LETO"
+  },
+  {
+    "s": "ZEUS",
+    "r": "creates",
+    "o": "DELOS"
+  },
+  {
+    "s": "ANTIOPE",
+    "r": "fled_to",
+    "o": "SICYON"
+  },
+  {
+    "s": "NICTEUS",
+    "r": "declares_war_against",
+    "o": "EPOPEUS"
+  },
+  {
+    "s": "NICTEUS",
+    "r": "child_of",
+    "o": "LYCUS"
+  },
+  {
+    "s": "LYCUS",
+    "r": "kills",
+    "o": "EPOPEUS"
+  },
+  {
+    "s": "LYCUS",
+    "r": "captures",
+    "o": "ANTIOPE"
+  },
+  {
+    "s": "ANTIOPE",
+    "r": "parent_of",
+    "o": "AMPHION"
+  },
+  {
+    "s": "ANTIOPE",
+    "r": "parent_of",
+    "o": "ZETHUS"
+  },
+  {
+    "s": "AMPHION",
+    "r": "kills",
+    "o": "LYCUS"
+  },
+  {
+    "s": "AMPHION",
+    "r": "punishes",
+    "o": "DIRCE"
+  },
+  {
+    "s": "AMPHION",
+    "r": "becomes_king_of",
+    "o": "THEBES"
+  },
+  {
+    "s": "ZETHUS",
+    "r": "sibling_of",
+    "o": "AMPHION"
+  },
+  {
+    "s": "LEDA",
+    "r": "married_to",
+    "o": "THESTIUS"
+  },
+  {
+    "s": "LEDA",
+    "r": "parent_of",
+    "o": "CASTOR"
+  },
+  {
+    "s": "LEDA",
+    "r": "parent_of",
+    "o": "POLYDEUCES"
+  },
+  {
+    "s": "ZEUS",
+    "r": "seduces",
+    "o": "LEDA"
+  },
+  {
+    "s": "CASTOR",
+    "r": "sibling_of",
+    "o": "POLYDEUCES"
+  },
+  {
+    "s": "EUROPA",
+    "r": "parent_of",
+    "o": "MINOS"
+  },
+  {
+    "s": "EUROPA",
+    "r": "parent_of",
+    "o": "AEACUS"
+  },
+  {
+    "s": "EUROPA",
+    "r": "parent_of",
+    "o": "RHADAMANTHUS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "transforms",
+    "o": "EUROPA"
+  },
+  {
+    "s": "CALLISTO",
+    "r": "married_to",
+    "o": "ARTEMIS"
+  },
+  {
+    "s": "HERA",
+    "r": "transforms",
+    "o": "CALLISTO"
+  },
+  {
+    "s": "ALCMENE",
+    "r": "married_to",
+    "o": "AMPHYTRION"
+  },
+  {
+    "s": "ALCMENE",
+    "r": "parent_of",
+    "o": "HERACLES"
+  },
+  {
+    "s": "SEMELLE",
+    "r": "married_to",
+    "o": "ZEUS"
+  },
+  {
+    "s": "SEMELLE",
+    "r": "killed_by",
+    "o": "ZEUS"
+  },
+  {
+    "s": "IO",
+    "r": "transformed_into",
+    "o": "WHITE COW"
+  },
+  {
+    "s": "HERA",
+    "r": "watches_over",
+    "o": "IO"
+  },
+  {
+    "s": "ARGUS-PANOPTES",
+    "r": "watches_over",
+    "o": "IO"
+  },
+  {
+    "s": "ZEUS",
+    "r": "swears_by",
+    "o": "STYX"
+  },
+  {
+    "s": "ZEUS",
+    "r": "grants_power_to",
+    "o": "SEMELLE"
+  },
+  {
+    "s": "ZEUS",
+    "r": "reveals_himself_as",
+    "o": "divine power"
+  },
+  {
+    "s": "SEMELLE",
+    "r": "consumed_in",
+    "o": "flames"
+  },
+  {
+    "s": "IO",
+    "r": "born_from",
+    "o": "INACHUS"
+  },
+  {
+    "s": "IO",
+    "r": "transformed_into",
+    "o": "white cow"
+  },
+  {
+    "s": "ZEUS",
+    "r": "transforms",
+    "o": "IO"
+  },
+  {
+    "s": "HERA",
+    "r": "challenges",
+    "o": "ZEUS"
+  },
+  {
+    "s": "HERA",
+    "r": "obtains",
+    "o": "animal"
+  },
+  {
+    "s": "ARGUS-PANOPTES",
+    "r": "guards",
+    "o": "IO"
+  },
+  {
+    "s": "HERMES",
+    "r": "succeeds_in",
+    "o": "putting all his eyes to sleep"
+  },
+  {
+    "s": "HERMES",
+    "r": "kills",
+    "o": "ARGUS-PANOPTES"
+  },
+  {
+    "s": "HERA",
+    "r": "sends_on_quest",
+    "o": "gadfly"
+  },
+  {
+    "s": "IO",
+    "r": "fled_to",
+    "o": "EGYPT"
+  },
+  {
+    "s": "IO",
+    "r": "gives_birth_to",
+    "o": "EPAPHUS"
+  },
+  {
+    "s": "EPAPHUS",
+    "r": "rules_over",
+    "o": "EGYPT"
+  },
+  {
+    "s": "Epaphus",
+    "r": "originated_from",
+    "o": "MEMPHIS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "appears_to",
+    "o": "DANAE"
+  },
+  {
+    "s": "ZEUS",
+    "r": "grants_power_to",
+    "o": "PHILEMON"
+  },
+  {
+    "s": "ZEUS",
+    "r": "grants_power_to",
+    "o": "BAUCIS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "transforms",
+    "o": "PHILEMON and BAUCIS"
+  },
+  {
+    "s": "LYCAON",
+    "r": "wars_against",
+    "o": "ZEUS"
+  },
+  {
+    "s": "LYCAON",
+    "r": "kills",
+    "o": "boy"
+  },
+  {
+    "s": "ZEUS",
+    "r": "punishes",
+    "o": "LYCAON"
+  },
+  {
+    "s": "ZEUS",
+    "r": "turns_into",
+    "o": "wolf"
+  },
+  {
+    "s": "ZEUS",
+    "r": "destroys",
+    "o": "fifty sons"
+  },
+  {
+    "s": "GAEA",
+    "r": "saves",
+    "o": "NYCTIMUS"
+  },
+  {
+    "s": "HERA",
+    "r": "punishes",
+    "o": "ZEUS"
+  },
+  {
+    "s": "HERA",
+    "r": "leaves",
+    "o": "ZEUS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "consults",
+    "o": "MOUNT CITHAERON"
+  },
+  {
+    "s": "HERA",
+    "r": "reconciles_with",
+    "o": "ZEUS"
+  },
+  {
+    "s": "HERA",
+    "r": "mother_of",
+    "o": "ARES"
+  },
+  {
+    "s": "HERA",
+    "r": "mother_of",
+    "o": "HEPHAESTUS"
+  },
+  {
+    "s": "HERA",
+    "r": "mother_of",
+    "o": "HEBE"
+  },
+  {
+    "s": "HERA",
+    "r": "mother_of",
+    "o": "EILEITHYIA"
+  },
+  {
+    "s": "HERA",
+    "r": "worshipped_at",
+    "o": "ARGOS"
+  },
+  {
+    "s": "HERA",
+    "r": "worshipped_at",
+    "o": "SAMOS"
+  },
+  {
+    "s": "HERA",
+    "r": "worshipped_at",
+    "o": "OLYMPIA"
+  },
+  {
+    "s": "HERA",
+    "r": "participated_in",
+    "o": "HERA'S RACES"
+  },
+  {
+    "s": "HERA",
+    "r": "participated_in",
+    "o": "OLYMPIC GAMES"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "born_from",
+    "o": "ZEUS"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "grants_power_to",
+    "o": "HUMAN BEINGS"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "participated_in",
+    "o": "TROJAN WAR"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "initiated",
+    "o": "AREOPAGUS"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "created",
+    "o": "ARGO"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "transforms",
+    "o": "ARACHNE"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "sacrifices_to",
+    "o": "PANATHENAEA"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "worshipped_at",
+    "o": "ATHENS"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "worshipped_at",
+    "o": "PARTHENON"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "sacrifices",
+    "o": "RAMS"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "sacrifices",
+    "o": "BULLS"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "sacrifices",
+    "o": "COWS"
+  },
+  {
+    "s": "PALLAS-ATHENE",
+    "r": "created",
+    "o": "OLIVE TREE"
+  },
+  {
+    "s": "THEMIS",
+    "r": "child_of",
+    "o": "CRONUS"
+  },
+  {
+    "s": "THEMIS",
+    "r": "child_of",
+    "o": "RHEA"
+  },
+  {
+    "s": "ZEUS",
+    "r": "consults",
+    "o": "THEMIS"
+  },
+  {
+    "s": "HESTIA",
+    "r": "child_of",
+    "o": "CRONUS"
+  },
+  {
+    "s": "HESTIA",
+    "r": "child_of",
+    "o": "RHEA"
+  },
+  {
+    "s": "DEMETER",
+    "r": "child_of",
+    "o": "CRONUS"
+  },
+  {
+    "s": "DEMETER",
+    "r": "child_of",
+    "o": "RHEA"
+  },
+  {
+    "s": "DEMETER",
+    "r": "parent_of",
+    "o": "PERSEPHONE"
+  },
+  {
+    "s": "HADES",
+    "r": "kidnaps",
+    "o": "PERSEPHONE"
+  },
+  {
+    "s": "DEMETER",
+    "r": "searches_for",
+    "o": "PERSEPHONE"
+  },
+  {
+    "s": "HECATE",
+    "r": "informs",
+    "o": "DEMETER"
+  },
+  {
+    "s": "HELIOS",
+    "r": "informs",
+    "o": "DEMETER"
+  },
+  {
+    "s": "ZEUS",
+    "r": "allows",
+    "o": "HADES"
+  },
+  {
+    "s": "DEMETER",
+    "r": "fled_to",
+    "o": "ELEUSIS"
+  },
+  {
+    "s": "DEMETER",
+    "r": "interacts_with",
+    "o": "DAUGHTERS OF CELEUS"
+  },
+  {
+    "s": "DAUGHTERS OF CELEUS",
+    "r": "consults",
+    "o": "METANEIRA"
+  },
+  {
+    "s": "DEMETER",
+    "r": "becomes_nurse_of",
+    "o": "DEMOPHOON"
+  },
+  {
+    "s": "DEMETER",
+    "r": "nursed",
+    "o": "DEMOPHOON"
+  },
+  {
+    "s": "DEMETER",
+    "r": "anointed",
+    "o": "DEMOPHOON"
+  },
+  {
+    "s": "DEMETER",
+    "r": "transforms",
+    "o": "DEMOPHOON"
+  },
+  {
+    "s": "METANEIRA",
+    "r": "watched",
+    "o": "DEMOPHOON"
+  },
+  {
+    "s": "DEMETER",
+    "r": "withdrew",
+    "o": "DEMOPHOON"
+  },
+  {
+    "s": "DEMETER",
+    "r": "revealed_as",
+    "o": "goddess"
+  },
+  {
+    "s": "DEMETER",
+    "r": "desired",
+    "o": "temple"
+  },
+  {
+    "s": "CELEUS",
+    "r": "built",
+    "o": "temple"
+  },
+  {
+    "s": "DEMETER",
+    "r": "took_up_residence_in",
+    "o": "temple"
+  },
+  {
+    "s": "DEMETER",
+    "r": "caused",
+    "o": "famine"
+  },
+  {
+    "s": "ZEUS",
+    "r": "despatched",
+    "o": "Iris"
+  },
+  {
+    "s": "ZEUS",
+    "r": "despatched",
+    "o": "gods"
+  },
+  {
+    "s": "DEMETER",
+    "r": "swore",
+    "o": "grain"
+  },
+  {
+    "s": "ZEUS",
+    "r": "sent",
+    "o": "HERMES"
+  },
+  {
+    "s": "HERMES",
+    "r": "entreating",
+    "o": "HADES"
+  },
+  {
+    "s": "HADES",
+    "r": "consented_to",
+    "o": "restore PERSEPHONE"
+  },
+  {
+    "s": "PERSEPHONE",
+    "r": "swallowed",
+    "o": "seeds of pomegranate"
+  },
+  {
+    "s": "HADES",
+    "r": "asserted_rights_over",
+    "o": "PERSEPHONE"
+  },
+  {
+    "s": "ZEUS",
+    "r": "effected",
+    "o": "compromise"
+  },
+  {
+    "s": "DEMETER",
+    "r": "resumed",
+    "o": "OLYMPUS"
+  },
+  {
+    "s": "DEMETER",
+    "r": "blessed",
+    "o": "earth"
+  },
+  {
+    "s": "DEMETER",
+    "r": "instituted",
+    "o": "Eleusinian Mysteries"
+  },
+  {
+    "s": "CELEUS",
+    "r": "appointed",
+    "o": "high-priest"
+  },
+  {
+    "s": "DEMETER",
+    "r": "presented",
+    "o": "TRIPTOLEMUS"
+  },
+  {
+    "s": "DEMETER",
+    "r": "punished",
+    "o": "Stellio"
+  },
+  {
+    "s": "DEMETER",
+    "r": "punished",
+    "o": "ERESICTHON"
+  },
+  {
+    "s": "METRA",
+    "r": "supported",
+    "o": "ERESICTHON"
+  },
+  {
+    "s": "APHRODITE",
+    "r": "parent_of",
+    "o": "ADONIS"
+  },
+  {
+    "s": "APHRODITE",
+    "r": "sends_on_quest",
+    "o": "AEAS"
+  },
+  {
+    "s": "APHRODITE",
+    "r": "married_to",
+    "o": "HEPHAESTUS"
+  },
+  {
+    "s": "HEPHAESTUS",
+    "r": "challenges",
+    "o": "APHRODITE"
+  },
+  {
+    "s": "ADONIS",
+    "r": "born_from",
+    "o": "APHRODITE"
+  },
+  {
+    "s": "ADONIS",
+    "r": "killed",
+    "o": "WILD BOAR"
+  },
+  {
+    "s": "APHRODITE",
+    "r": "bemoans",
+    "o": "ADONIS"
+  },
+  {
+    "s": "HADES",
+    "r": "grants_power_to",
+    "o": "ADONIS"
+  },
+  {
+    "s": "URANUS",
+    "r": "parent_of",
+    "o": "CRONUS"
+  },
+  {
+    "s": "CRONUS",
+    "r": "wounds",
+    "o": "URANUS"
+  },
+  {
+    "s": "APHRODITE",
+    "r": "created",
+    "o": "CYTHERA"
+  },
+  {
+    "s": "APHRODITE",
+    "r": "transforms",
+    "o": "SAND"
+  },
+  {
+    "s": "APHRODITE",
+    "r": "worshipped_at",
+    "o": "CYPRUS"
+  },
+  {
+    "s": "HELIOS",
+    "r": "parent_of",
+    "o": "AETES"
+  },
+  {
+    "s": "HELIOS",
+    "r": "parent_of",
+    "o": "CIRCE"
+  },
+  {
+    "s": "HELIOS",
+    "r": "married_to",
+    "o": "PERSE"
+  },
+  {
+    "s": "HELIOS",
+    "r": "loves",
+    "o": "CLYTIE"
+  },
+  {
+    "s": "CLYTIE",
+    "r": "transforms",
+    "o": "FLOWER"
+  },
+  {
+    "s": "HELIOS",
+    "r": "grants_power_to",
+    "o": "PHAETHON"
+  },
+  {
+    "s": "PHAETHON",
+    "r": "born_from",
+    "o": "CLYMENE"
+  },
+  {
+    "s": "CLYMENE",
+    "r": "tells",
+    "o": "PHAETHON"
+  },
+  {
+    "s": "PHAETHON",
+    "r": "fled_to",
+    "o": "HELIOS"
+  },
+  {
+    "s": "HELIOS",
+    "r": "guards",
+    "o": "PHAETHON"
+  },
+  {
+    "s": "PHAETHON",
+    "r": "child_of",
+    "o": "CLYMENE"
+  },
+  {
+    "s": "CLYMENE",
+    "r": "parent_of",
+    "o": "PHAETHON"
+  },
+  {
+    "s": "PHAETHON",
+    "r": "born_from",
+    "o": "HELIOS"
+  },
+  {
+    "s": "HELIOS",
+    "r": "parent_of",
+    "o": "PHAETHON"
+  },
+  {
+    "s": "PHAETHON",
+    "r": "visited",
+    "o": "HELIOS"
+  },
+  {
+    "s": "PHAETHON",
+    "r": "participated_in",
+    "o": "TITANOMACHIA"
+  },
+  {
+    "s": "PHAETHON",
+    "r": "challenges",
+    "o": "HELIOS"
+  },
+  {
+    "s": "HELIOS",
+    "r": "transforms",
+    "o": "CYCNUS"
+  },
+  {
+    "s": "ZEUS",
+    "r": "kills",
+    "o": "PHAETHON"
+  },
+  {
+    "s": "PHAETHON",
+    "r": "died_in",
+    "o": "ERIDANUS"
+  },
+  {
+    "s": "PHAETHON",
+    "r": "buried_in",
+    "o": "ERIDANUS"
+  },
+  {
+    "s": "HELIOS",
+    "r": "worshipped_at",
+    "o": "RHODES"
+  },
+  {
+    "s": "HELIOS",
+    "r": "rules_over",
+    "o": "RHODES"
+  },
+  {
+    "s": "HELIOS",
+    "r": "created",
+    "o": "COLOOSSUS OF RHODES"
+  }
+]
